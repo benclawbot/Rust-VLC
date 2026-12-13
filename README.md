@@ -1,5 +1,8 @@
 # Rust-VLC
 
+![Rust VLC · Project House](assets/project-house-hero.svg)
+
+
 A local movie and music player built with Rust, Slint and libVLC 3, inspired by [VLC Première](https://github.com/benclawbot/VLC-Premiere). Movies and Music share one player, so browsing another collection keeps playback running.
 
 The current release is **0.1.3**. See the [release notes](docs/RELEASE_0.1.3.md) for the latest changes.
