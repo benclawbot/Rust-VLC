@@ -289,7 +289,7 @@ jobs:
           name: rust-vlc-${{ matrix.artifact_os }}-${{ matrix.arch }}-installer
           path: dist
 
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         if: matrix.platform != 'Arch Linux'
         with:
           python-version: '3.x'
